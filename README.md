@@ -214,11 +214,11 @@ Because functional doesn't mean it has to look boring. ♡
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=adindaan&show_icons=true&hide_border=true&title_color=72B01D&icon_color=72B01D&text_color=3F6B12&bg_color=F7F5E8"
+    src="https://github-readme-stats.vercel.app/api?username=zoldrkn&show_icons=true&hide_border=true&title_color=72B01D&icon_color=72B01D&text_color=3F6B12&bg_color=F7F5E8"
     height="170"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=adindaan&layout=compact&hide_border=true&title_color=72B01D&text_color=3F6B12&bg_color=F7F5E8"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=zoldrkn&layout=compact&hide_border=true&title_color=72B01D&text_color=3F6B12&bg_color=F7F5E8"
     height="170"
   />
 </p>
