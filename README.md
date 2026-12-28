@@ -60,7 +60,7 @@
 <!-- GITHUB STATS CARDS -->
 <p align="center"><b>📊 GitHub Stats</b></p>
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=USERNAME_GITHUB_KAMU&show_icons=true&bg_color=EDF5EE&title_color=2F5D46&text_color=4A7C59&icon_color=6B9E78&border_color=C4DFC9&border_radius=12" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zoldrkn&show_icons=true&bg_color=EDF5EE&title_color=2F5D46&text_color=4A7C59&icon_color=6B9E78&border_color=C4DFC9&border_radius=12" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME_GITHUB_KAMU&layout=compact&bg_color=EDF5EE&title_color=2F5D46&text_color=4A7C59&border_color=C4DFC9&border_radius=12" />
 </p>
 
